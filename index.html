@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Samprity Nandi, a CSE AIML student.">
+  <title>Samprity Nandi | Personal Portfolio</title>
+
+  <style>
+    /* ---------- Basic reset ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #243047;
+      background: #f4f7fc;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    /* ---------- Header and navigation ---------- */
+    header {
+      background: #172554;
+      color: #ffffff;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    nav a:hover,
+    nav a:focus {
+      color: #bfdbfe;
+    }
+
+    /* ---------- Main content ---------- */
+    main {
+      width: min(100% - 32px, 1000px);
+      margin: 30px auto;
+    }
+
+    section {
+      background: #ffffff;
+      padding: 30px;
+      margin-bottom: 22px;
+      border-radius: 16px;
+      box-shadow: 0 5px 18px rgba(23, 37, 84, 0.07);
+      scroll-margin-top: 18px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 58px 24px;
+      background: linear-gradient(135deg, #dbeafe, #eef2ff);
+    }
+
+    .hero .intro {
+      color: #1d4ed8;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .hero h1 {
+      color: #172554;
+      font-size: clamp(2rem, 6vw, 3.2rem);
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      max-width: 620px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      color: #1d4ed8;
+      font-size: 1.65rem;
+      margin-bottom: 16px;
+    }
+
+    .about-details {
+      margin-top: 16px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .detail {
+      background: #f5f8ff;
+      padding: 12px 14px;
+      border-radius: 10px;
+      overflow-wrap: anywhere;
+    }
+
+    /* ---------- Skills ---------- */
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      list-style: none;
+    }
+
+    .skills-list li {
+      background: #e0e7ff;
+      color: #1e3a8a;
+      padding: 9px 17px;
+      border-radius: 24px;
+      font-weight: 700;
+    }
+
+    /* ---------- Projects ---------- */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .project-card {
+      background: #f7f9ff;
+      border-left: 4px solid #2563eb;
+      padding: 18px;
+      border-radius: 10px;
+    }
+
+    .project-card h3 {
+      color: #172554;
+      margin-bottom: 7px;
+    }
+
+    .project-card p {
+      overflow-wrap: anywhere;
+    }
+
+    /* ---------- Contact ---------- */
+    .contact-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .contact-links a {
+      color: #1d4ed8;
+      overflow-wrap: anywhere;
+    }
+
+    footer {
+      background: #172554;
+      color: #ffffff;
+      text-align: center;
+      padding: 20px 16px;
+    }
+
+    /* ---------- Mobile responsive layout ---------- */
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+        padding: 18px 16px;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 12px 16px;
+      }
+
+      main {
+        width: calc(100% - 24px);
+        margin: 16px auto;
+      }
+
+      section {
+        padding: 21px 18px;
+        margin-bottom: 16px;
+      }
+
+      .hero {
+        padding: 42px 18px;
+      }
+
+      .about-details,
+      .project-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section-title {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <p class="logo">Samprity Nandi</p>
+
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="intro">Hello! Welcome to my portfolio</p>
+      <h1 id="hero-title">I'm Samprity Nandi</h1>
+      <p>B.Tech Student | Computer Science and Engineering (Artificial Intelligence and Machine Learning)</p>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <h2 class="section-title" id="about-title">About Me</h2>
+      <p>
+        I am a B.Tech student in Computer Science and Engineering
+        (Artificial Intelligence and Machine Learning). I am interested
+        in programming, web development, and learning new technologies.
+        I enjoy improving my skills by practising and building projects.
+      </p>
+
+      <div class="about-details">
+        <p class="detail"><strong>Department:</strong> CSE AIML</p>
+        <p class="detail"><strong>College:</strong> Supreme Knowledge Foundation Group of Institutions</p>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <h2 class="section-title" id="skills-title">My Skills</h2>
+      <ul class="skills-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Python</li>
+        <li>C Programming</li>
+      </ul>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 class="section-title" id="projects-title">My Projects</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <h3>Personal Portfolio Website</h3>
+          <p>A responsive one-page portfolio made with HTML and CSS.</p>
+        </article>
+
+        <article class="project-card">
+          <h3>Student Marksheet Page</h3>
+          <p>A practice webpage for displaying student information and marks using an HTML table.</p>
+        </article>
+
+        <article class="project-card">
+          <h3>Python Practice Programs</h3>
+          <p>Beginner programming exercises using Python lists, dictionaries, and strings.</p>
+        </article>
+      </div>
+      <p style="margin-top: 14px; font-size: 0.9rem;">
+        You can replace or add project descriptions as you complete more projects.
+      </p>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 class="section-title" id="contact-title">Contact Me</h2>
+      <div class="contact-links">
+        <p><strong>Email:</strong>
+          <a href="mailto:samprity.nandi123@gmail.com">samprity.nandi123@gmail.com</a>
+        </p>
+        <p><strong>GitHub:</strong>
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Visit GitHub and add your profile link</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Samprity Nandi. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
